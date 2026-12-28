@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://june8572-design.github.io/shift-calc-2027/sitemap.xml
