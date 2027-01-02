@@ -552,17 +552,24 @@ details.case-more[open] > summary{margin-bottom:8px}
 .cl-cta strong{color:#312e81}
 .promo p b{color:#fff}
 
-/* ───────── v4: 최하단 보조 CTA (기업 사례·강화 CTA 아래) ───────── */
-.bottom-cta{margin-top:14px; border:1px solid #c7d2fe; border-radius:var(--radius); padding:16px 20px; background:linear-gradient(120deg,#eef2ff 0%, #f5f3ff 100%); display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; box-shadow:var(--shadow); scroll-margin-top:14px}
-.bottom-cta-main{max-width:760px; min-width:0}
+/* ───────── v6: 최하단 투트랙 CTA (개인 근무자용 1트랙 + 사업장·관리자용 1트랙) ───────── */
+.bottom-cta{margin-top:14px; border:1px solid #c7d2fe; border-radius:var(--radius); padding:18px 20px 15px; background:linear-gradient(120deg,#eef2ff 0%, #f5f3ff 100%); box-shadow:var(--shadow); scroll-margin-top:14px}
+.bottom-cta-head{max-width:820px}
 .bottom-cta-tag{display:inline-block; font-size:11px; font-weight:800; color:#3730a3; background:#e0e7ff; border-radius:999px; padding:3px 10px; margin-bottom:6px}
-.bottom-cta h3{font-size:15.5px; font-weight:800; letter-spacing:-0.02em; color:#1e1b4b; margin-bottom:4px}
-.bottom-cta p{margin:0; font-size:12px; color:var(--ink-2); line-height:1.6; word-break:keep-all}
-.bottom-cta p b{color:#312e81}
-.bottom-cta-right{display:flex; flex-direction:column; align-items:flex-end; gap:6px}
-.bottom-cta-btn{display:inline-flex; align-items:center; justify-content:center; gap:6px; background:#4338ca; color:#fff; font-weight:800; font-size:13px; padding:11px 16px; border-radius:11px; text-decoration:none; white-space:nowrap}
+.bottom-cta h3{font-size:17px; font-weight:800; letter-spacing:-0.03em; color:#1e1b4b; margin-bottom:4px; line-height:1.4; word-break:keep-all}
+.bottom-cta-sub{margin:0; font-size:12px; color:var(--ink-2); line-height:1.6; word-break:keep-all}
+.cta-tracks{display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:10px; margin-top:12px; align-items:stretch}
+.cta-track{border:1px solid #c7d2fe; border-radius:12px; padding:11px 12px; background:rgba(255,255,255,.74); display:flex; flex-direction:column; gap:8px; min-width:0}
+.cta-track-label{font-size:11.5px; font-weight:800; color:#3730a3; letter-spacing:-0.01em; line-height:1.4; word-break:keep-all}
+.cta-track-sub{font-weight:600; color:var(--muted)}
+.cta-biz-row{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:8px}
+.bottom-cta-btn{display:inline-flex; align-items:center; justify-content:center; gap:6px; background:#4338ca; color:#fff; font-weight:800; font-size:13px; padding:11px 14px; border-radius:11px; text-decoration:none; text-align:center; line-height:1.35}
 .bottom-cta-btn:hover{background:#312e81}
-.bottom-cta-note{font-size:11px; color:var(--muted)}
+.cta-btn-personal{flex:1; width:100%}
+.cta-biz-row .bottom-cta-btn{background:#fff; color:#312e81; border:1px solid #a5b4fc; font-size:12px; padding:10px 10px; word-break:keep-all}
+.cta-biz-row .bottom-cta-btn:hover{background:#eef2ff}
+.cta-biz-row .cta-btn-biz-alt{border-color:#c4b5fd; color:#4c1d95; background:#f5f3ff}
+.bottom-cta-footnote{margin:10px 0 0; font-size:11px; color:var(--muted); line-height:1.6}
 
 /* ───────── v5: 수당별 계산법 카드 ───────── */
 .allow-guide-grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:8px}
@@ -589,7 +596,8 @@ details.case-more[open] > summary{margin-bottom:8px}
   .promo{padding:18px 16px}
   .promo-right{align-items:flex-start}
   .bottom-cta{padding:15px 14px}
-  .bottom-cta-right{align-items:stretch; width:100%}
+  .cta-tracks{grid-template-columns:minmax(0,1fr)}
+  .cta-biz-row{grid-template-columns:minmax(0,1fr)}
   .bottom-cta-btn{width:100%; min-height:44px}
   .hero-amount{font-size:27px}
   .info-card, .limit-card{padding:15px 14px 14px}
@@ -1384,17 +1392,27 @@ details.case-more[open] > summary{margin-bottom:8px}
     </div>
   </section>
 
-  <!-- ══════════ v4: 최하단 보조 CTA (FAQ·기업 사례를 끝까지 읽은 방문자용) ══════════ -->
+  <!-- ══════════ v6: 최하단 투트랙 CTA (개인 근무자용 1트랙 + 사업장·관리자용 1트랙) ══════════ -->
   <section class="bottom-cta" id="full-version-bottom" aria-labelledby="h-bottom-cta">
-    <div class="bottom-cta-main">
-      <span class="bottom-cta-tag">정식판 엑셀 · 2,900원 · 무매크로 · 1회 구매</span>
-      <h3 id="h-bottom-cta">매달 반복되는 급여명세서 대조, 2027년 12개월을 엑셀 한 파일로</h3>
-      <p>이 페이지는 한 달(1개월)만 계산하고 새로고침하면 입력값이 사라집니다. 2027년 1~12월 근무표·연차·수당·월별 차트를 PC에 저장해 계속 대조하려면 <b>정식판 엑셀(.xlsx · 2,900원 · 무매크로 · 1회 구매)</b>을 받아 보세요.</p>
+    <div class="bottom-cta-head">
+      <span class="bottom-cta-tag">정식판 엑셀 · 무매크로 · 1회 구매 · 구독 없음</span>
+      <h3 id="h-bottom-cta">내 급여 확인 끝! 이제 1년치 파일 하나로 편하게 쓰세요</h3>
+      <p class="bottom-cta-sub">2027년 1월 확정 최저시급(10,700원) · 4대보험(약 10.09%) · 무매크로 .xlsx</p>
     </div>
-    <div class="bottom-cta-right">
-      <a class="bottom-cta-btn" id="bottomCtaLink" href="https://www.groble.im/products/kvTAFx" data-groble-cta target="_blank" rel="noopener noreferrer">엑셀 정식판 받기 · 2,900원</a>
-      <span class="bottom-cta-note">그로블 안전결제 · 구매 즉시 다운로드</span>
+    <div class="cta-tracks">
+      <div class="cta-track cta-track-personal">
+        <span class="cta-track-label">개인 근무자용</span>
+        <a class="bottom-cta-btn cta-btn-personal" id="bottomCtaLink" href="https://www.groble.im/products/kvTAFx" data-groble-cta data-groble-product="kvTAFx" target="_blank" rel="noopener noreferrer">내 1년 근무·연차 엑셀 소장하기 · 2,900원</a>
+      </div>
+      <div class="cta-track cta-track-business">
+        <span class="cta-track-label">사업장·관리자용 <span class="cta-track-sub">(사장님·반장·총무)</span></span>
+        <div class="cta-biz-row">
+          <a class="bottom-cta-btn cta-btn-biz" id="bottomCtaStandard" href="https://www.groble.im/products/nghpPJ" data-groble-cta data-groble-product="nghpPJ" target="_blank" rel="noopener noreferrer">STANDARD (5시트) · 19,000원</a>
+          <a class="bottom-cta-btn cta-btn-biz cta-btn-biz-alt" id="bottomCtaDeluxe" href="https://www.groble.im/products/picJ39" data-groble-cta data-groble-product="picJ39" target="_blank" rel="noopener noreferrer">DELUXE (8시트·명세서·연차) · 29,000원</a>
+        </div>
+      </div>
     </div>
+    <p class="bottom-cta-footnote">결제 즉시 ZIP 다운로드 · 보안 경고 없는 순수 수식 파일</p>
   </section>
 
   <footer class="page-foot">
@@ -1548,6 +1566,12 @@ const CUTOFF_LABEL = { 'last': '마감 말일', '10': '마감 10일', '15': '마
  * v3: ?preset=<key> 가 프리셋 화이트리스트에 있으면, utm_content가 없을 때
  *     utm_content=preset-<key> 를 자동으로 붙인다(명시된 utm_content가 있으면 그 값을 우선). */
 const GROBLE_URL = 'https://www.groble.im/products/kvTAFx';
+/* v6: 투트랙 CTA — 상품별 그로블 URL (체크리스트·상단 배너 CTA는 기존 kvTAFx 유지) */
+const GROBLE_PRODUCTS = {
+  kvTAFx: 'https://www.groble.im/products/kvTAFx',
+  nghpPJ: 'https://www.groble.im/products/nghpPJ',
+  picJ39: 'https://www.groble.im/products/picJ39',
+};
 const VERIFIER_URL = 'https://june8572-design.github.io/shift-calc-2027/';
 const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
 const UTM_VALUE_RE = /^[A-Za-z0-9._~-]{1,64}$/;
@@ -1561,9 +1585,10 @@ function presetKeyFromSearch(search) {
   return null;
 }
 
-function grobleUrlWithUtm(search) {
+function grobleUrlWithUtm(search, productUrl) {
+  const baseUrl = (typeof productUrl === 'string' && productUrl) ? productUrl : GROBLE_URL;
   let params;
-  try { params = new URLSearchParams(search || ''); } catch (e) { return GROBLE_URL; }
+  try { params = new URLSearchParams(search || ''); } catch (e) { return baseUrl; }
   const kept = [];
   let hasContent = false;
   for (const key of UTM_KEYS) {
@@ -1577,13 +1602,23 @@ function grobleUrlWithUtm(search) {
     const pk = presetKeyFromSearch(search);
     if (pk && pk !== 'custom') kept.push(`utm_content=${encodeURIComponent(`preset-${pk}`)}`);
   }
-  return kept.length ? `${GROBLE_URL}?${kept.join('&')}` : GROBLE_URL;
+  return kept.length ? `${baseUrl}?${kept.join('&')}` : baseUrl;
+}
+
+/* v6: CTA 링크별 상품 키(data-groble-product) → 그로블 상품 URL. 모르는 키·미지정은 기존 kvTAFx. */
+function grobleProductUrl(a) {
+  const key = a && typeof a.getAttribute === 'function' ? a.getAttribute('data-groble-product') : null;
+  return (key && Object.prototype.hasOwnProperty.call(GROBLE_PRODUCTS, key)) ? GROBLE_PRODUCTS[key] : GROBLE_URL;
 }
 
 function applyUtmPassthrough() {
-  const target = grobleUrlWithUtm(window.location.search);
-  document.querySelectorAll('a[data-groble-cta]').forEach((a) => { a.href = target; });
-  return target;
+  let first = null;
+  document.querySelectorAll('a[data-groble-cta]').forEach((a) => {
+    const href = grobleUrlWithUtm(window.location.search, grobleProductUrl(a));
+    a.href = href;
+    if (first === null) first = href;
+  });
+  return first === null ? grobleUrlWithUtm(window.location.search) : first;
 }
 
 const ICON_CAL = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>';
@@ -2377,7 +2412,7 @@ window.ShiftCalc = {
   HOLIDAYS_2027, HOLIDAYS_2026_TAIL, HOLIDAY_MAP, PRESETS, CODES, WORK_CODES,
   calcDay, calcPeriod, parsePattern, getPeriod, enumerateDates, monthsBetween, dowOf, dayNum,
   state, recalc, resetAll, applyPreset, presetKeyFromSearch,
-  grobleUrlWithUtm, applyUtmPassthrough, buildSummaryText, copyTextFallback,
+  grobleUrlWithUtm, grobleProductUrl, GROBLE_PRODUCTS, applyUtmPassthrough, buildSummaryText, copyTextFallback,
 };
 
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
